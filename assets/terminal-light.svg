@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" role="img" aria-label="foys GitHub profile terminal summary">
+  <defs>
+    <linearGradient id="accentGrad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0969da" />
+      <stop offset="100%" stop-color="#1a7f37" />
+    </linearGradient>
+    <clipPath id="frameClip-light">
+      <rect x="1" y="1" width="878" height="428" rx="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .title {
+      font-size: 12px;
+      font-weight: 600;
+      fill: #656d76;
+    }
+    .prompt {
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .key {
+      font-size: 13px;
+      font-weight: 700;
+      fill: #0969da;
+    }
+    .val {
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .caption {
+      font-size: 11px;
+      font-weight: 600;
+      fill: #656d76;
+      letter-spacing: 0.4px;
+    }
+    .brand {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 5px;
+    }
+    .subbrand {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      fill: #656d76;
+    }
+    .row {
+      opacity: 0;
+      animation: fadeSlide 0.45s ease-out forwards;
+    }
+    .bar {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: growBar 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .cursor {
+      animation: blink 1.1s steps(2, start) infinite;
+    }
+    .glow {
+      animation: pulseGlow 4s ease-in-out infinite;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateX(6px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes growBar {
+      from { opacity: 0.15; transform: scaleY(0.08); }
+      to { opacity: 1; transform: scaleY(1); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#frameClip-light)">
+    <rect x="1" y="1" width="878" height="428" rx="12" fill="#ffffff" />
+    <rect x="1" y="1" width="878" height="36" fill="#f6f8fa" />
+    <line x1="1" y1="37" x2="879" y2="37" stroke="#d0d7de" stroke-width="1" />
+
+    <!-- Window Controls -->
+    <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
+    <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" />
+    <circle cx="58" cy="19" r="5.5" fill="#27c93f" />
+    <text x="440" y="23" text-anchor="middle" class="mono title">foys@drachten — zsh — neofetch --github</text>
+
+    <!-- Left Pane: Emblem + 16-Week Pulse + Color Swatches -->
+    <rect x="34" y="58" width="270" height="142" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <g class="glow">
+      <text x="169" y="102" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1a7f37">[ &gt;_ LOCAL-FIRST ]</text>
+      <text x="169" y="144" text-anchor="middle" class="mono brand" fill="url(#accentGrad-light)">FOYS</text>
+    </g>
+    <text x="169" y="170" text-anchor="middle" class="mono subbrand">AI HOORT ERBIJ · NL</text>
+    <line x1="66" y1="184" x2="272" y2="184" stroke="#d0d7de" stroke-width="1" />
+
+    <!-- 16-Week Sparkline -->
+    <text x="34" y="230" class="mono caption">16-WEEK PULSE</text>
+    <text x="304" y="230" text-anchor="end" class="mono caption">peak 183/wk</text>
+    <line x1="34" y1="336" x2="304" y2="336" stroke="#e5e9ee" stroke-width="1" />
+    <rect class="bar" x="34.0" y="328.0" width="12" height="6.0" rx="3" fill="#8250df" style="animation-delay:0.15s" /><rect class="bar" x="51.2" y="328.0" width="12" height="6.0" rx="3" fill="#8250df" style="animation-delay:0.185s" /><rect class="bar" x="68.4" y="316.3" width="12" height="17.7" rx="3" fill="#8250df" style="animation-delay:0.22s" /><rect class="bar" x="85.6" y="328.0" width="12" height="6.0" rx="3" fill="#8250df" style="animation-delay:0.255s" /><rect class="bar" x="102.8" y="325.7" width="12" height="8.3" rx="3" fill="#8250df" style="animation-delay:0.29s" /><rect class="bar" x="120.0" y="328.0" width="12" height="6.0" rx="3" fill="#8250df" style="animation-delay:0.325s" /><rect class="bar" x="137.2" y="318.7" width="12" height="15.3" rx="3" fill="#8250df" style="animation-delay:0.36s" /><rect class="bar" x="154.4" y="326.1" width="12" height="7.9" rx="3" fill="#8250df" style="animation-delay:0.395s" /><rect class="bar" x="171.6" y="262.0" width="12" height="72.0" rx="3" fill="#1a7f37" style="animation-delay:0.43s" /><rect class="bar" x="188.8" y="297.0" width="12" height="37.0" rx="3" fill="#0969da" style="animation-delay:0.465s" /><rect class="bar" x="206.0" y="313.9" width="12" height="20.1" rx="3" fill="#8250df" style="animation-delay:0.5s" /><rect class="bar" x="223.2" y="323.4" width="12" height="10.6" rx="3" fill="#8250df" style="animation-delay:0.535s" /><rect class="bar" x="240.4" y="311.6" width="12" height="22.4" rx="3" fill="#8250df" style="animation-delay:0.57s" /><rect class="bar" x="257.6" y="325.0" width="12" height="9.0" rx="3" fill="#8250df" style="animation-delay:0.605s" /><rect class="bar" x="274.8" y="328.0" width="12" height="6.0" rx="3" fill="#8250df" style="animation-delay:0.64s" /><rect class="bar" x="292.0" y="328.0" width="12" height="6.0" rx="3" fill="#8250df" style="animation-delay:0.675s" />
+
+    <!-- Neofetch Swatches -->
+    <rect x="34" y="368" width="28" height="12" rx="3" fill="#24292f" /><rect x="68" y="368" width="28" height="12" rx="3" fill="#cf222e" /><rect x="102" y="368" width="28" height="12" rx="3" fill="#1a7f37" /><rect x="136" y="368" width="28" height="12" rx="3" fill="#9a6700" /><rect x="170" y="368" width="28" height="12" rx="3" fill="#0969da" /><rect x="204" y="368" width="28" height="12" rx="3" fill="#8250df" /><rect x="238" y="368" width="28" height="12" rx="3" fill="#1b7c83" /><rect x="272" y="368" width="28" height="12" rx="3" fill="#d0d7de" />
+
+    <!-- Vertical Divider -->
+    <line x1="326" y1="54" x2="326" y2="404" stroke="#e5e9ee" stroke-width="1" />
+
+    <!-- Right Pane: Terminal Prompt + Specs -->
+    <text x="350" y="74" class="mono prompt"><tspan fill="#1a7f37">foys@ai-hoort-erbij</tspan><tspan fill="#656d76"> ~ $ </tspan><tspan fill="#1f2328">neofetch --profile</tspan></text>
+    <rect x="686" y="61" width="8" height="15" rx="1.5" fill="#0969da" class="cursor" />
+
+    <g class="row" style="animation-delay:0.12s"><text x="350" y="108" class="key">Role</text><text x="478" y="108" class="val" fill="#1f2328">Solo Developer · AI Hoort Erbij</text></g><g class="row" style="animation-delay:0.19s"><text x="350" y="130" class="key">Location</text><text x="478" y="130" class="val" fill="#1f2328">Drachten, The Netherlands</text></g><g class="row" style="animation-delay:0.26s"><text x="350" y="152" class="key">Ethos</text><text x="478" y="152" class="val" fill="#0969da">Local-First · Zero-Bloat · Native Web</text></g><g class="row" style="animation-delay:0.33s"><text x="350" y="174" class="key">Stack</text><text x="478" y="174" class="val" fill="#1f2328">C11 · Rust · Python · JS/TS · SQLite</text></g><g class="row" style="animation-delay:0.4s"><text x="350" y="196" class="key">Focus</text><text x="478" y="196" class="val" fill="#1f2328">Tiny LLM Engines · Agents · Fast Web</text></g><g class="row" style="animation-delay:0.47s"><text x="350" y="218" class="key">Hardware</text><text x="478" y="218" class="val" fill="#656d76">WSL2 · AVX2/FMA · RTX 3050 Ti (4 GB)</text></g><g class="row" style="animation-delay:0.56s"><text x="350" y="258" class="key">Uptime</text><text x="478" y="258" class="val" fill="#1f2328">5y 1m on GitHub</text></g><g class="row" style="animation-delay:0.63s"><text x="350" y="280" class="key">Activity (12m)</text><text x="478" y="280" class="val" fill="#1a7f37">696 contributions · 99 active days</text></g><g class="row" style="animation-delay:0.7s"><text x="350" y="302" class="key">Best Streak</text><text x="478" y="302" class="val" fill="#bc4c00">26 days (current: 1d)</text></g><g class="row" style="animation-delay:0.77s"><text x="350" y="324" class="key">Public Repos</text><text x="478" y="324" class="val" fill="#1f2328">39 public · 7 original</text></g><g class="row" style="animation-delay:0.84s"><text x="350" y="346" class="key">Synced</text><text x="478" y="346" class="val" fill="#656d76">2026-12-15 UTC (GitHub Actions)</text></g>
+
+    <line x1="350" y1="236" x2="852" y2="236" stroke="#e5e9ee" stroke-width="1" />
+
+    <!-- Footer Status -->
+    <circle cx="355" cy="394" r="4" fill="#1a7f37" />
+    <text x="367" y="398" class="mono caption">ONLINE · shipping tiny engines, fast web &amp; agent tools</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="428" rx="12" fill="none" stroke="#d0d7de" stroke-width="1.5" />
+</svg>
